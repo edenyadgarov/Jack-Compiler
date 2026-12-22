@@ -56,8 +56,6 @@ flowchart TD
 
 ## Source Code Availability
 
-This repository presents the architecture and functionality of an academic project completed as part of the Nand to Tetris course.
+The source code is kept private in accordance with the Nand to Tetris course guidelines.
 
-The source code is not publicly available in accordance with the course creators' guidelines.
-
-Developed as a collaborative academic project at the Hebrew University of Jerusalem.
+Recruiters interested in reviewing the implementation are welcome to contact me. Access may be granted subject to course policies and approval.
